@@ -14,11 +14,11 @@ The Registry does not take any policy position on energy transition policy, and 
 
 <a name=paradigm>**What is the Registry's theory of change?**</a>
 
-Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue duis dolore te feugait nulla facilisi.   
+The Registry is based on the idea that the carbon budget cannot be effectively managed if granular data about current and potential carbon emissions are not available in public domain. The first stage of its life is therefore to collect and curate all such information in public domain, and normalise and standardise such data so that it can be compared by country, project, and company.
 
-Nam liber tempor cum soluta nobis eleifend option congue nihil imperdiet doming id quod mazim placerat facer possim assum. Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.   
+The second stage involves working with all relevant agencies, principally but not exclusively governments, to complete a global view of the emissions embedded in fossil fuel reserves and resources which creates a new paradigm of information. Producing country governments around the world currently have widely differing policies as regards the data needed to estimate and measure emissions from the fossil fuel industries. Some release large amounts of information around reserves and resource bases, and estimates of upstream emissions. Others maintain that many such data sets cannot be released into public domain because of business confidentiality, national security, or some other reason. The Registry seeks to promote a paradigm under which, first all data which already exist and are germane to management of the carbon budget are released into public domain, and second, to encourage countries to expand transparency by mandating additional data - notably, third party measurement of actual emissions levels, which currently remains rare.
 
-Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis.   
+The overarching goal is to create a world in which the dimensions and potential emissions of every single fossil fuel asset are in public domain. This is necessary (though clearly not sufficient) for any energy transition policy to be successful.
 
 <a name=verification>**How are the data in the registry verified?**</a>
 
