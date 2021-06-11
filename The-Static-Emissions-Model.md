@@ -17,9 +17,11 @@ The two separate ranges must be compounded to show the potential range of emissi
 
 Emissions from the upstream are lower than those from the combustion process of fossil fuels, but with an acknowledged much wider range of variance. The Registry's global base for estimating upstream emissions is a data set published by [the International Energy Agency](https://github.com/JesperWe/grff-portal/blob/main/reference-models/IEA_Emissions_intensities_210410.xlsx) in January 2021.
 
-The data set takes 2,204 oil projects around the world, and 1,155 gas projects, representing total global production of each fossil fuel. Each project has estimates and projections for a range of causes of carbon emissions in the upstream, including energy used in the extraction process, flaring, vented and fugitive methane emissions, and transportation into the refining unit. The range of 
+The data set takes 2,204 oil projects around the world, and 1,155 gas projects, representing total global production of each fossil fuel. Each project has estimates and projections for a range of causes of carbon emissions in the upstream, including energy used in the extraction process, flaring, vented and fugitive methane emissions, and transportation into the refining unit. Each of the projects then has an estimate of emissions per barrel (or barrel of oil equivalent, in the case of gas) attached to it.
 
+The project data are anonymised in the IEA data set, so individual producers cannot be directly associated with the upstream emissions intensities. The approach the Registry has therefore adopted is in third steps: first, the estimates are ordered by carbon intensity and multiplied by the volume of production in the project. Second, the cumulative totals of the projects are added. Third the corresponding level of emissions per barrel is selected at the 10th and 90th percentiles (by volume), as well as the weighted average.
 
+The resulting ranges for oil are between 21 and 106 kg of CO2E per barrel (weighted average of 57 kgs/barrel) while for gas it is between 54 and 140 kgco2e/boe (weighted average of 76 kg/boe). 
 
 
 
