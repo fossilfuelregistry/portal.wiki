@@ -13,6 +13,8 @@ Conversion into emissions levels is provided by a second range of constants. For
 
 The two separate ranges must be compounded to show the potential range of emissions per volume. For oil, one tonne of crude oil could therefore produce emissions between 2.85 and 3.38 tonnes of CO2E. For gas the range is from 1.95 thousands tonnes of CO2E per million cubic metres to 2.10 thousand tonnes.
 
+## Upstream Emissions ##
+
 
 
 
