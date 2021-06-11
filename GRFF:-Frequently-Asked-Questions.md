@@ -38,7 +38,7 @@ The Registry deploys three techniques to deal with the uncertainties in the data
 
 2) **Multiple sourcing**: Where possible, multiple sources are used for the same data, including where they diverge. This allows users to see divergences  (and their sources), and offers a true representation of underlying uncertainty rather than a spurious precision which might be false.
 
-3) The Registry is forming a technical advisory panel, including experts with experience in these issues from all three economic sectors (public, private and civil society). All major methodological choices are subjected to internal scrutiny. In addition, full documentation and access to raw source documents is also offered on the website, enabling full external scrutiny.
+3) **Technical Advisory Panel** The Registry is forming a technical advisory panel, including experts with experience in these issues from all three economic sectors (public, private and civil society). All major methodological choices are subjected to internal scrutiny. In addition, full documentation and access to raw source documents is also offered on the website, enabling full external scrutiny.
 
 <a name=whoby>**Who is behind the Global Registry for Fossil Fuels?**</a>
 
