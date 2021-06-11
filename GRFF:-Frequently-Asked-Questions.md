@@ -1,4 +1,3 @@
-Where we put nice things so everyone thinks we're great. 
 
 * <a href=#policy>What is the Registry's position on Energy Transition policy?</a>
 * <a href=#paradigm>What is the Registry's theory of change?</a>
