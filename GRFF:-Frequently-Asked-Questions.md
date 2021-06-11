@@ -42,7 +42,7 @@ The Registry deploys three techniques to deal with the uncertainties in the data
 
 <a name=whoby>**Who is behind the Global Registry for Fossil Fuels?**</a>
 
-Consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus.   
+Initial funding for the Registry has been provided by the [Fossil Fuel Non-Proliferation Treaty](https://fossilfueltreaty.org/), an umbrella group of civil society activists. It is being implemented by [the Carbon Tracker Initiative](https://carbontracker.org/), and [the Global Energy Monitor](https://globalenergymonitor.org/).
 
 <a name=already>**No it really bloody doesn't!**</a>
 
