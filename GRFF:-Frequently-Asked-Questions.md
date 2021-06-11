@@ -22,9 +22,24 @@ The overarching goal is to create a world in which the dimensions and potential 
 
 <a name=verification>**How are the data in the registry verified?**</a>
 
-Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea
+The Registry curates all data in public domain which reach a minimum level of credibility because of who has published them. Statistically speaking, by far the most significant class of sources for fossil fuel resources is governments. Next are fossil fuel producing companies filing reports to regulators in a compliance context. Occasional use is made of specialist media deemed to have reached a certain level of reputation. 
 
-Consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus.   
+It is important to note that reserves and resource data are not themselves empirical measurements, but interpretative judgements made on commercial and geological grounds. It is equally important to point out that, contrary to common perception, this is in fact the case for **all** reserves and resource figures, not just those published by the Registry or which exist in public domain. Although the fossil fuel industries, governments and third party investors use commercial information services which publish reserves and resource numbers for most of the fossil fuel assets in the world, such services do not provide provenance of such numbers. At best they are derived from primary actors such as governments and companies, but even then they remain reserves and resource estimates. In many cases, intelligent guesswork is used, and techniques such as interpolation and extrapolation to fill gaps in data series. 
+
+No verified data source of fossil fuel resources therefore exists. This is a key feature of the current policy framework which the Registry seeks to change.
+
+As regards data and projections of carbon emissions from fossil fuels, the Registry uses the most granular authoritative sources it can access in public domain for each asset or class of assets. At a global level, these are the conversion factors offered by the IPCC process for fossil fuel combustion (Scope 3 emissions) and a set of projections published by the International Energy Agency (IEA) in January 2021 for upstream emissions of oil and gas. As more specific country- and asset-level estimates become available, they will be layered into the database to supplement or replace global level estimates.
+
+Eventually, actual measurement of emissions, rather than different techniques of projection, may become more the norm.
+
+The Registry deploys three techniques to deal with the uncertainties in the data:
+
+1) **Clear provenance**: The provenance of every single data point within the Registry is always one click away. While this cannot provide verification of the data, it gives users more context.
+
+29 **Multiple sourcing**: 
+
+
+
 
 <a name=whoby>**Who is behind the Global Registry for Fossil Fuels?**</a>
 
