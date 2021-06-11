@@ -66,9 +66,8 @@ As of June 11, 2021 the Registry had surveyed about five billion data points to 
 The details of the ranges the Registry uses are laid out in the description of [the Statistical Emissions Model](https://github.com/JesperWe/grff-portal/wiki/The-Static-Emissions-Model).
 
 Broadly speaking, carbon emissions from fossil fuel use are overwhelmingly _inferred_ and _projected_, not _measured_ directly. This inevitably creates 
-a margin of uncertainty, which the Registry seeks to represent as faithfully as possible based on current data and methodologies.
+a margin of uncertainty, which the Registry seeks to represent as faithfully as possible based on current data and methodologies. In some cases it may be that publicising the margin of uncertainty will lead to a more rigorous approach to emissions projections. As carbon pricing increases both in value per tonne and the proportion of fossil fuels which fall under some kind of carbon pricing regime (about 20% as of mid-2021), there is likely to be growing attention on the issue of empirical data around emissions.
 
 <a name=who>**Who is the Registry for?**</a>
 
-Consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus.   
-
+The Registry aims to be a useful tool in management of the carbon budget. As such, potential users could be governments, international agencies, the investment community and civil society around the world. 
