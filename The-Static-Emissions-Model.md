@@ -3,4 +3,21 @@
 
 ## Scope 3 Emissions ##
 
-The current (0.1) version of the model uses ratios and constants established in the scientific process of the Intergovernmental Panel on Climate Change (IPCC). The latest Assessment Report ([AR5](https://www.ipcc.ch/assessment-report/ar5/), published in 2013), refers to values first published in 2006 to assess emissions from crude oil and gas. 
+The current (0.1) version of the model uses ratios and constants established in the scientific process of the Intergovernmental Panel on Climate Change (IPCC). The latest Assessment Report ([AR5](https://www.ipcc.ch/assessment-report/ar5/), published in 2013), refers to values first published in 2006 to assess emissions from crude oil and gas.
+
+The [IPCC approach](https://www.ipcc-nggip.iges.or.jp/public/2006gl/pdf/2_Volume2/V2_1_Ch1_Introduction.pdf) works in two stages. First, a ratio is expressed for the conversion of oil and gas into amounts of energy. Then a second set of ratios are used to convert the energy into emissions. Each of these conversion stages is expressed as a range of low, medium and high for both oil and gas. 
+
+For oil, volume is converted into energy from 40.2 terajoules (TJ) per thousand tonnes (low) to 44.8 TJ. For natural gas the Registry uses the volume-to-energy conversion ratio provided by the BP Statistical Analysis of 36 Petajoules per billion cubic metres.
+
+Conversion into emissions levels is provided by a second range of constants. For oil, these vary from 71.1 (low) through 73.3 (mid) to 75.5 (high) tonnes of CO2E per terajoule. The ratios for gas are lower, reflecting the lower carbon intensity of gas per unit of energy produced by combustion: from 54.3 (low) through 56.1 (mid) to 58.3 tonnes of CO2E per terajoule.
+
+The two separate ranges must be compounded to show the potential range of emissions per volume. For oil, one tonne of crude oil could therefore produce emissions between 2.85 and 3.38 tonnes of CO2E. For gas the range is from 1.95 thousands tonnes of CO2E per million cubic metres to 2.10 thousand tonnes.
+
+
+
+
+
+
+
+
+
