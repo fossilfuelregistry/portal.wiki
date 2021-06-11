@@ -15,7 +15,7 @@ The two separate ranges must be compounded to show the potential range of emissi
 
 ## Upstream Emissions ##
 
-Emissions from the upstream are lower than those from the combustion process of fossil fuels, but with an acknowledged much wider range of variance. The Registry's global base for estimating upstream emissions is a data set published by the International Energy Agency in January 2021. 
+Emissions from the upstream are lower than those from the combustion process of fossil fuels, but with an acknowledged much wider range of variance. The Registry's global base for estimating upstream emissions is a data set published by [the International Energy Agency](https://github.com/JesperWe/grff-portal/blob/main/reference-models/IEA_Emissions_intensities_210410.xlsx) in January 2021. 
 
 
 
