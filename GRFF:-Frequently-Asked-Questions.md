@@ -7,6 +7,8 @@
 * <a href=#data>What data does the Registry use?</a>
 * <a href=#ranges>Doesn't the fact the ranges are wide make the Registry hard to use?</a>
 * <a href=#who>Who is the Registry for?</a>
+* <a href=#open>In what sense is the Registry "open"?</a>
+
 
 <a name=policy>**What is the Registry's position on Energy Transition policy?**</a>
 
@@ -73,4 +75,13 @@ a margin of uncertainty, which the Registry seeks to represent as faithfully as 
 The Registry aims to be a useful tool in management of the carbon budget. As such, potential users could be governments, international agencies, the investment community and civil society around the world. 
 
 An initial [map of user stories](https://github.com/JesperWe/grff-portal/blob/main/reference-models/UserStories_Prototype01.pdf) is posted on Github.
+
+<a name=open>**In what sense is the Registry "open"**</a>
+
+The Registry is a public service offering which belongs to the open source community. All data and code to build the website is available under [Creative Commons license BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and is hosted on Github. Core processes of the Registry are also public, such as the [the Open Data Catalog](https://docs.google.com/spreadsheets/d/1Mojw-mRA3sDZ1Fuc0Ze7KVYAFz2jyc17FznnfLXymKc/edit#gid=883597385), which lists data sets to be integrated into the Registry, and [associated research ideas](https://docs.google.com/spreadsheets/d/1Mojw-mRA3sDZ1Fuc0Ze7KVYAFz2jyc17FznnfLXymKc/edit#gid=1983212573).
+
+
+
+
+
 
