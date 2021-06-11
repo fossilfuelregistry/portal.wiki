@@ -57,7 +57,9 @@ This is not the case for several reasons:
 
 <a name=data>**What data does the Registry use?**</a>
 
-Consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus.   
+Datasets of fossil fuel reserves, resources and production are incorporated into the Registry mainly from public sources. Each significant data set is accompanied by a [data documentation sheet](https://github.com/JesperWe/grff-portal/wiki/Data-Curation-Documentation), which provides access to the raw files and describes the normalisation process.
+
+As of June 11, 2021 the Registry had surveyed about five billion data points to generate 350,000 records of fossil fuel production and resources across 7,000 assets worldwide.
 
 <a name=ranges>**Why does the Registry put carbon emissions in ranges?**</a>
 
