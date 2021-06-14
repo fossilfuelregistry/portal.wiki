@@ -21,7 +21,7 @@ The data set takes 2,204 oil projects around the world, and 1,155 gas projects, 
 
 The project data are anonymised in the IEA data set, so individual producers cannot be directly associated with the upstream emissions intensities. The approach the Registry has therefore adopted is in third steps: first, the estimates are ordered by carbon intensity and multiplied by the volume of production in the project. Second, the cumulative totals of the projects are added. Third the corresponding level of emissions per barrel is selected at the 10th and 90th percentiles (by volume), as well as the weighted average.
 
-The resulting ranges for oil are between 21 and 106 kg of CO2E per barrel (weighted average of 57 kgs/barrel) while for gas it is between 54 and 140 kgco2e/boe (weighted average of 76 kg/boe).
+The resulting ranges for oil are 21 kg of CO2E per barrel (10th percentile), rising to 57 kgs/barrel (weighted average) and 106 kgs CO2e per barrel (90th percentile). For gas the range starts at 54 kg per boe (10th percentile), through 76 kg / boe (weighted average), rising to 140 kgco2e/boe (90th percentile).
 
 ## Factorisation of methane is CO2E equivalence ##
 
