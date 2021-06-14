@@ -27,4 +27,11 @@ The resulting ranges for oil are between 21 and 106 kg of CO2E per barrel (weigh
 
 
 
+## Country- and Project- specific emissions estimates ##
+
+
+
+
+## Beyond static: life-of-project emissions modelling and measurement ##
+
 
