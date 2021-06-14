@@ -41,11 +41,7 @@ It should also be noted that debates about how to factorise methane to create ca
 
 The projections methodology described above serves as the base layer for emissions estimates. Over time the Registry anticipates being able to access projections which are more specific, at country or individual project level. When available, these will help to narrow the range of estimates. A case-by-case approach will be adopted as to whether such narrower ranges of estimate will replace the global ranges altogether, or be used to supplement them.
 
-One example of a dataset that will be integrated are country-level estimates of upstream emissions in crude oil production produced by the [Opgee project at Stanford University](https://eao.stanford.edu/research-areas/opgee). Opgee, whose research has been used to implement the state of California's clean fuel standard, has published carbon intensity estimates for some 950 grades of crude oil, and aggregated country-level emissions estimates for 91 states.
-
-
-
-
+One example of a dataset that will be integrated are country-level estimates of upstream emissions in crude oil production produced by the [Opgee project at Stanford University](https://eao.stanford.edu/research-areas/opgee). Opgee, whose research has been used to implement the state of California's clean fuel standard, has published carbon intensity estimates for some 950 grades of crude oil, and [aggregated country-level emissions for 91 states.](https://github.com/JesperWe/grff-portal/blob/main/reference-models/OPGEE%20aar6859_Results_Data_MinusMonteCarlo.xlsx).
 
 ## Beyond static: life-of-project emissions modelling and measurement ##
 
