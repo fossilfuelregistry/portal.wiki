@@ -45,4 +45,9 @@ One example of a dataset that will be integrated are country-level estimates of 
 
 ## Beyond static: life-of-project emissions modelling and measurement ##
 
+Eventually, the Registry's emissions modelling must move beyond a static mode, in which constant correlations are assumed between volumes of fossil fuels and emissions, to time-series mode, in which the question of when emissions may happen becomes a critical factor. This is necessary for at least two reasons. First, 
+
+
+
+
 
