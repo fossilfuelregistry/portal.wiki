@@ -25,7 +25,17 @@ The resulting ranges for oil are between 21 and 106 kg of CO2E per barrel (weigh
 
 ## Factorisation of methane is CO2E equivalence ##
 
+The numbers derived for the base upstream emissions projections above use the most common factorisation for methane as carbon dioxide equivalence, that of "GWP100", or the Global Warming Potential of methane over 100 years compared to carbon dioxide. The IPCC process includes two factorisations of methane, GWP100 and GWP20, which tracks the impact of methane in the atmosphere over 20 years.
 
+GWP20 gives a much higher factorisation of methane to carbon dioxide: in the IPCC's Fifth Assessment Report, GWP100 was given as a range between 28 and 34 compared to CO2, whereas GWP20 lies in a range between 84 and 87. The reason is that methane is a much more potent greenhouse gas than carbondioxide but also breaks down in the atmosphere, leading to it becoming less potent over time. 
+
+The Registry's Static Emissions Model offers the option to calculate using GWP20 instead of GWP100. This is achieved by taking the IEA dataset, extracting the methane component which was calculated according to the GWP100 constants, refactoring it to GWP20, and adding back into the projection for overall upstream emissions. 
+
+The GWP20 ranges for upstread emissions for a barrel of crude oil are from 41 kgs per barrel (10th percentile) through 110 kgs (weighted average) to 199 kgs (90th percentile). For gas the numbers are 130 kgs of CO2e per barrel of oil equivalent (10th percentile), through 197 kgs (weighted average) to 431 kgs per boe (90th percentile).
+
+Although GWP100 has been deployed more often to build the estimates included in Greenhouse Gas inventories, the IPCC process states, when offering both ratios, that it does not recommend one rather than another. GWP20 could be of greater analytical value in contexts relating to study of potential feedback loops, for example. The state of New York adopted GWP20 as its main factorisation in regulations in 2019.
+
+It should also be noted that debates about how to factorise methane to create carbon dioxide equivalence figures are ongoing. As well as debate aover the choice of GWP100 versus GWP20, some experts also suggest the GWP approach should be replaced by Global Temperature Potential (GTP), [which was introduced into the IPCC process in 2005.](https://www.gti.energy/wp-content/uploads/2019/02/CMR-Implications-Using-Different-GWP-Time-Horizons-White-Paper-2019.pdf). Some researchers are also suggesting adaptation of the existing GWP methodology to [so-called "GWP*" (GWP Star) calculations.](https://www.youtube.com/watch?v=w9cz5PDo2UQ).
 
 ## Country- and Project- specific emissions estimates ##
 
