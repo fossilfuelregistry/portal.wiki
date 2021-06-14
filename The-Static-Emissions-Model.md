@@ -45,7 +45,9 @@ One example of a dataset that will be integrated are country-level estimates of 
 
 ## Beyond static: life-of-project emissions modelling and measurement ##
 
-Eventually, the Registry's emissions modelling must move beyond a static mode, in which constant correlations are assumed between volumes of fossil fuels and emissions, to time-series mode, in which the question of when emissions may happen becomes a critical factor. This is necessary for at least two reasons. First, 
+Eventually, the Registry's emissions modelling must move beyond a static mode, in which constant correlations are assumed between volumes of fossil fuels and emissions, to time-series mode, in which the question of when emissions may happen becomes a critical factor. This is necessary for at least two reasons. First, a key function of the Registry over time will be to assist in calculations of financial liability because of emissions through carbon pricing. There are indications that many jurisdictions envisage creating a ramp of carbon pricing over the 2020s (i.e. Canada, where carbon taxes will rise from about $30 USD per tonne of CO2 equivalent to about $130 per tonne by 2030). This means the potential future date of emissions is key. Second, as project-level data start to replace generic estimates of emissions, aspects such as project life stage will have a critical impact on emissions estimates. Carbon intensity can rise sharply in mature oil and gas fields, such that overall emissions levels could stay the same, or even rise, even as production volumes of fossil fuels themselves decline.
+
+For this reason the Registry will make a time-series equivalent of emissions projections available by full public launch in October 2021.
 
 
 
