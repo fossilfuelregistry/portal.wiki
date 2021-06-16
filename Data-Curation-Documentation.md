@@ -1,5 +1,5 @@
 
-_As of June 16, 2021 the Registry has processed data for 7,007 oil and gas assets, creating 355,000 records from about five billion raw data points._
+_As of June 16, 2021 the Registry has processed production history and reserves data for 7,007 oil and gas assets, creating 355,000 records from about five billion raw data points._
 
 
 * [Mexico: Production and Reserves](https://drive.google.com/drive/folders/1MfX8k89xEeVgW-pyntsFSLVRnaDw09CT?usp=sharing): 413 fields, 19,823 production records, 18,160	reserves records, from about 900,000 data points.
