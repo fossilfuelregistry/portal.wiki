@@ -74,7 +74,7 @@ a margin of uncertainty, which the Registry seeks to represent as faithfully as 
 
 The Registry aims to be a useful tool in management of the carbon budget. As such, potential users could be governments, international agencies, the investment community and civil society around the world. 
 
-An initial [map of user stories](https://github.com/JesperWe/grff-portal/blob/main/reference-models/UserStories_Prototype01.pdf) is posted on Github.
+An initial [map of user stories](https://github.com/JesperWe/grff-portal/blob/main/reference-models/Registry_UserStories_210617.pdf) is posted on Github.
 
 <a name=open>**In what sense is the Registry "open"**</a>
 
