@@ -1,0 +1,2 @@
+The Registry uses historical production and reserves data to create a number of future production paths. These are not intended as predictions, but to serve as a basis to quantify the range of future possible CO2E emissions from a producing country or individual fossil fuel project.
+  
