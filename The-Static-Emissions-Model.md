@@ -23,7 +23,7 @@ The project data are anonymised in the IEA data set, so individual producers can
 
 The resulting ranges for oil are 21 kg of CO2E per barrel (10th percentile), rising to 57 kgs/barrel (weighted average) and 106 kgs CO2e per barrel (90th percentile). For gas the range starts at 54 kg per boe (10th percentile), through 76 kg / boe (weighted average), rising to 140 kgco2e/boe (90th percentile).
 
-## <a name=methane_factoring>Factorisation of methane is CO2E equivalence </a>##
+## <a name=methane_factoring>Factorisation of methane as CO2E equivalence </a> ##
 
 The numbers derived for the base upstream emissions projections above use the most common factorisation for methane as carbon dioxide equivalence, that of "GWP100", or the Global Warming Potential of methane over 100 years compared to carbon dioxide. The IPCC process includes two factorisations of methane, GWP100 and GWP20, which tracks the impact of methane in the atmosphere over 20 years.
 
