@@ -1,7 +1,7 @@
 
 [The Static Emissions Model](https://github.com/JesperWe/grff-portal/blob/main/reference-models/Static_emissions_model_210511_2017.xlsx) - uses a range of constant values taken mainly from the IPCC process to convert volumes of gas and oil into energy, and then a second range to convert energy into emissions. 
 
-## Scope 3 Emissions ##
+<a name=combustion_emissions>## Scope 3 Emissions ##</a>
 
 The current (0.1) version of the model uses ratios and constants established in the scientific process of the Intergovernmental Panel on Climate Change (IPCC). The latest Assessment Report ([AR5](https://www.ipcc.ch/assessment-report/ar5/), published in 2013), refers to values first published in 2006 to assess emissions from crude oil and gas.
 
@@ -13,7 +13,7 @@ Conversion into emissions levels is provided by a second range of constants. For
 
 The two separate ranges must be compounded to show the potential range of emissions per volume. For oil, one tonne of crude oil could therefore produce emissions between 2.85 and 3.38 tonnes of CO2E. For gas the range is from 1.95 thousands tonnes of CO2E per million cubic metres to 2.10 thousand tonnes.
 
-## Upstream Emissions ##
+<a name=upstream_emissions>## Upstream Emissions ##</a>
 
 Emissions from the upstream are lower than those from the combustion process of fossil fuels, but with an acknowledged much wider range of variance. The Registry's global base for estimating upstream emissions is a data set published by [the International Energy Agency](https://github.com/JesperWe/grff-portal/blob/main/reference-models/IEA_Emissions_intensities_210410.xlsx) in January 2021.
 
