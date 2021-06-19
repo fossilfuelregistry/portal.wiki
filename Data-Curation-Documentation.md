@@ -1,6 +1,15 @@
 
+
+### Status of Registry Data ### 
+
 _As of June 16, 2021 the Registry has processed production history and reserves data for 7,007 oil and gas assets, creating 355,000 records from about five billion raw data points._
 
+### Country Level Data ### 
+
+Three global sources have been used to compile production and reserves data for oil and gas producing countries: the BP Global Statistical Analysis (BP), data held by the Energy Information Administration, an agency in the United States Federal Statistical System (EIA), and the database of the Oil Producing and Exporting Countries (OPEC). Where national regulator datasets are available, they are used in addition.
+
+
+### Project-Level Data by Jurisdiction ### 
 
 * [Mexico: Production and Reserves](https://drive.google.com/drive/folders/1MfX8k89xEeVgW-pyntsFSLVRnaDw09CT?usp=sharing): 413 fields, 19,823 production records, 18,160	reserves records, from about 900,000 data points.
 * British Columbia, Canada - Production and Reserves: 2,523 projects at the pool or sub-pool level, creating 57,225 production records and about 5,000	reserves records from about six million data points initially.
