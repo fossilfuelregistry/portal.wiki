@@ -37,7 +37,7 @@ Although GWP100 has been deployed more often to build the estimates included in 
 
 It should also be noted that debates about how to factorise methane to create carbon dioxide equivalence figures are ongoing. As well as debate aover the choice of GWP100 versus GWP20, some experts also suggest the GWP approach should be replaced by Global Temperature Potential (GTP), [which was introduced into the IPCC process in 2005.](https://www.gti.energy/wp-content/uploads/2019/02/CMR-Implications-Using-Different-GWP-Time-Horizons-White-Paper-2019.pdf). Some researchers are also suggesting adaptation of the existing GWP methodology to [so-called "GWP*" (GWP Star) calculations.](https://www.youtube.com/watch?v=w9cz5PDo2UQ).
 
-## Country- and Project- specific emissions estimates ##
+## <a name=opgee_countryspecific>Country- and Project- specific emissions estimates</a> ##
 
 The projections methodology described above serves as the base layer for emissions estimates. Over time the Registry anticipates being able to access projections which are more specific, at country or individual project level. When available, these will help to narrow the range of estimates. A case-by-case approach will be adopted as to whether such narrower ranges of estimate will replace the global ranges altogether, or be used to supplement them.
 
