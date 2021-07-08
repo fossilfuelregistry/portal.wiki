@@ -12,6 +12,7 @@ Three global sources have been used to compile production and reserves data for 
 ### Project-Level Data by Jurisdiction ### 
 
 * [Mexico: Production and Reserves](https://drive.google.com/drive/folders/1MfX8k89xEeVgW-pyntsFSLVRnaDw09CT?usp=sharing): 413 fields, 19,823 production records, 18,160	reserves records, from about 900,000 data points.
+* [US Gulf of Mexico: Production and Reserves](https://docs.google.com/document/d/1eFv1A-nI9JMP5UK7oAjdw9c7kAdrV6sB9mDuZh1eiJc/edit): 1,317 projects (defined as "fields" in BOEM data), 78,758 project-level production records, 75,642 project-level reserves figures.
 * British Columbia, Canada - Production and Reserves: 2,523 projects at the pool or sub-pool level, creating 57,225 production records and about 5,000	reserves records from about six million data points initially.
 * [USA, state of Texas: production](https://drive.google.com/drive/folders/1MfX8k89xEeVgW-pyntsFSLVRnaDw09CT?usp=sharing): Data are currently grouped by 1,876 operators across the state, creating 44,228 records. The original source files from th4e Texas Railroad Commission contain over four billion data points. 
 * [Argentina: project-level production and reserves](https://docs.google.com/document/d/15puda1rbHw4VRdGLxxJ7XJvj3TSZww47Y8lSGWoeTJU/edit): About 800,000 data points on the Ministry of Economy website interpreted into 21,775 project production records, and 8,660 reserves records for 711 assets.
