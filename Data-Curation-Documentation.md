@@ -2,7 +2,7 @@
 
 ### Status of Registry Data ### 
 
-_As of August 10, 2021 the Registry has processed production history and reserves data for 10,338 oil and gas assets, creating 450,000 records from about five billion raw data points._
+_As of August 14, 2021 the Registry has processed production history and reserves data for 10,338 oil and gas assets, creating 450,000 records from about five billion raw data points._
 
 ### Country Level Data ### 
 
