@@ -21,7 +21,7 @@ Three global sources have been used to compile production and reserves data for 
 * Texas
 * Colorado
 * Netherlands
-* Norway
-* Queensland
-* South Australia
+* [Norway: project-level production and reserves](https://docs.google.com/document/d/1bprUFjL8-3eMW_DnXy1utHm3JWqHcBDdeB9YdhHdmOQ/edit): About 120,000 data points on the website of the Norwegian Petroleum Directorate, which operates an extensive open data platform, interpreted into 4,500 project production and 290 reserves records for 118 fields.
+* Australia: Queensland
+* Australia: South Australia
 * Denmark
