@@ -8,6 +8,14 @@ _As of August 14, 2021 the Registry has processed production history and reserve
 
 Three global sources have been used to compile production and reserves data for oil and gas producing countries: the BP Global Statistical Analysis (BP), data held by the Energy Information Administration, an agency in the United States Federal Statistical System (EIA), and the database of the Oil Producing and Exporting Countries (OPEC). Where national regulator datasets are available, they are used in addition.
 
+The time series for the global sources are as follows:
+
+* BP: oil (1965), gas (1970), coal (1981)
+* EIA: oil (1973), gas (1980), coal (1980)
+* OPEC: oil (1960), gas (1960).
+
+
+
 
 ### Project-Level Data by Jurisdiction ### 
 
